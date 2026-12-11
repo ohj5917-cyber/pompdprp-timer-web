@@ -58,6 +58,12 @@ function applyDuration() {
   reset();
 }
 
+const clockEl = document.querySelector("#clock");
+
+function renderClock() {
+  clockEl.textContent = new Date().toLocaleTimeString("ko-KR");
+}
+
 startBtn.addEventListener("click", start);
 stopBtn.addEventListener("click", stop);
 resetBtn.addEventListener("click", reset);
@@ -68,3 +74,5 @@ window.addEventListener("storage", applyDuration);
 window.addEventListener("pageshow", applyDuration);
 
 render();
+renderClock();
+setInterval(renderClock, 200);

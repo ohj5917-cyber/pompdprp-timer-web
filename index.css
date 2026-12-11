@@ -34,6 +34,12 @@ h1 {
   letter-spacing: 0.05em;
 }
 
+.clock {
+  font-size: 1.25rem;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.85;
+}
+
 .timer {
   font-size: clamp(4rem, 22vw, 6.5rem);
   font-weight: 700;
